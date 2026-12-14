@@ -69,11 +69,57 @@ Titanic Dataset (`titanic.csv`)
 
 ---
 
-## Repository Contents
-- `Task1.ipynb` – Data Cleaning and Preprocessing
-- `Task2.ipynb` – Exploratory Data Analysis
-- `titanic.csv` – Dataset
-- `README.md` – Project documentation
+## Task 3: House Price Prediction using Multiple Linear Regression
+
+### Objective
+To build a Machine Learning model that predicts house prices based on different house features.
+
+### Dataset Features
+- Area_sqft
+- Bedrooms
+- Bathrooms
+- House_Age
+- Location_Score
+
+**Target Variable:** Price
+
+### Model Used
+- Multiple Linear Regression (Scikit-learn)
+
+### Model Performance & Evaluation
+
+The model was evaluated using the following regression metrics:
+
+| Metric | Result |
+|---|---:|
+| Mean Absolute Error (MAE) | 102,360.19 |
+| Mean Squared Error (MSE) | 13,806,169,965.48 |
+| R² Score | 0.9984 |
+
+### Performance Analysis
+- The model achieved an R² score of approximately **99.84%**.
+- The R² score indicates that the model explains approximately 99.84% of the variation in house prices on the test data.
+- MAE represents the average absolute difference between actual and predicted prices.
+- MSE measures the average squared prediction error.
+
+**Note:** R² Score is used for regression evaluation; it is not classification accuracy.
+
+### Visualization
+- Actual vs. Predicted values were visualized using a scatter plot and regression line.
+
+### Tools and Libraries
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+### Learning Outcomes
+- Learned Multiple Linear Regression.
+- Understood model training and prediction.
+- Practiced train-test splitting.
+- Evaluated model performance using MAE, MSE, and R² Score.
+- Visualized model predictions.
 
 ---
 
