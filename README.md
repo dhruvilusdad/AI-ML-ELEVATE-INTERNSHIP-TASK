@@ -1,4 +1,4 @@
-# AI/ML Internship – Task 1 & Task 2
+# AI/ML Internship – All Task 
 
 ## Overview
 This repository contains the work completed during my AI & ML Internship.
