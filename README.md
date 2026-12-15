@@ -123,5 +123,109 @@ The model was evaluated using the following regression metrics:
 
 ---
 
+# Task 4: Breast Cancer Classification Using Logistic Regression
+
+## Project Overview
+This project focuses on building a binary classification model using Logistic Regression to predict whether a breast tumor is **Benign (B)** or **Malignant (M)**.
+
+The Breast Cancer Wisconsin dataset is used to train and evaluate the machine learning model.
+
+## Objective
+- Understand and implement Logistic Regression.
+- Perform data preprocessing.
+- Split data into training and testing sets.
+- Standardize the features.
+- Train a classification model.
+- Evaluate model performance using different metrics.
+- Understand the Sigmoid Function.
+- Perform classification threshold tuning.
+
+## Dataset Information
+- Dataset: Breast Cancer Wisconsin Dataset
+- Total Records: 569
+- Target Column: `diagnosis`
+- Features: Numerical tumor-related features
+- Classes:
+  - Benign (B) = 0
+  - Malignant (M) = 1
+
+## Technologies & Libraries Used
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+## Data Preprocessing
+The following preprocessing steps were performed:
+
+1. Loaded the dataset using Pandas.
+2. Removed unnecessary columns (`id` and `Unnamed: 32`).
+3. Encoded the target variable:
+   - Benign = 0
+   - Malignant = 1
+4. Separated features (X) and target (y).
+5. Split the dataset into training and testing sets (80:20).
+6. Used StandardScaler to standardize the features.
+
+## Model Training
+Logistic Regression was used for binary classification.
+
+The model was trained using the training dataset and predictions were made on the testing dataset.
+
+## Model Evaluation
+
+The model was evaluated using Confusion Matrix, Precision, Recall, F1-score and ROC-AUC.
+
+### Confusion Matrix
+```text
+[[71  1]
+ [ 3 39]]
+```
+
+### Classification Report
+
+| Metric | Benign (0) | Malignant (1) |
+|---|---:|---:|
+| Precision | 0.96 | 0.97 |
+| Recall | 0.99 | 0.93 |
+| F1-score | 0.97 | 0.95 |
+| Support | 72 | 42 |
+
+- Accuracy: Approximately 96%
+- ROC-AUC Score: 0.9960
+
+## Threshold Tuning
+The default classification threshold of 0.5 was changed to 0.3 to study its effect on model predictions.
+
+| Metric | Default Threshold (0.5) | New Threshold (0.3) |
+|---|---:|---:|
+| Precision | 0.9750 | 0.9762 |
+| Recall | 0.9286 | 0.9762 |
+
+The lower threshold improved Recall, helping the model identify more malignant cases in the test dataset.
+
+## Sigmoid Function
+The Sigmoid Function converts a model's output into a probability between 0 and 1.
+
+Formula:
+
+σ(z) = 1 / (1 + e⁻ᶻ)
+
+It is used in Logistic Regression to estimate the probability of a sample belonging to a particular class.
+
+## ROC Curve
+The ROC Curve visualizes the relationship between True Positive Rate and False Positive Rate at different classification thresholds.
+
+The model achieved an ROC-AUC score of 0.9960, indicating excellent class discrimination on the test dataset.
+
+## Conclusion
+In this project, Logistic Regression was successfully implemented for breast cancer classification.
+
+The model achieved approximately 96% accuracy and an ROC-AUC score of 0.9960. Threshold tuning also improved the Recall score from 0.9286 to 0.9762.
+
+This project provided practical experience with binary classification, feature scaling, model evaluation, the Sigmoid Function, ROC Curve and threshold tuning.
+
 **Internship:** AI & ML Internship  
 **Organization:** Elevate Labs
