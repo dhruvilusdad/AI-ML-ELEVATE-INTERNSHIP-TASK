@@ -227,5 +227,72 @@ The model achieved approximately 96% accuracy and an ROC-AUC score of 0.9960. Th
 
 This project provided practical experience with binary classification, feature scaling, model evaluation, the Sigmoid Function, ROC Curve and threshold tuning.
 
+# Task 5: Decision Trees and Random Forests
+
+## AI & ML Internship – Elevate Labs
+
+### Objective
+To learn and implement tree-based machine learning models for classification, analyze overfitting, understand feature importance, and evaluate model performance using cross-validation.
+
+### Dataset
+- **Dataset:** Heart Disease Dataset
+- **Task:** Binary Classification
+- **Target:** Heart Disease Prediction
+
+### Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Graphviz
+- Joblib
+- Jupyter Notebook
+
+### Work Completed
+1. Loaded and explored the Heart Disease dataset.
+2. Performed data preprocessing and feature encoding.
+3. Trained a Decision Tree Classifier.
+4. Visualized the Decision Tree.
+5. Analyzed overfitting using training and testing accuracy.
+6. Controlled tree complexity using `max_depth`.
+7. Trained a Random Forest Classifier.
+8. Compared Decision Tree and Random Forest performance.
+9. Visualized Random Forest Feature Importance.
+10. Evaluated the model using Confusion Matrix, Classification Report, and Cross-Validation.
+11. Saved both trained models using Joblib.
+
+### Model Performance
+
+| Model | Testing Accuracy |
+|---|---:|
+| Decision Tree | 78.3% |
+| Random Forest | 84.24% |
+
+*Note: Results are based on the current notebook outputs.*
+
+### Feature Importance
+The Random Forest model identified important features such as:
+- Cholesterol (chol)
+- Thalach
+- Age
+- Oldpeak
+- Exercise-induced angina (exang)
+
+### Saved Models
+- `decision_tree_model.pkl`
+- `random_forest_model.pkl`
+
+### Key Learnings
+- Decision Tree classification
+- Random Forest and Ensemble Learning
+- Overfitting and tree depth control
+- Feature Importance
+- Cross-Validation
+- Model Evaluation
+
+### Conclusion
+Implemented Decision Tree and Random Forest classifiers for heart disease prediction. Compared their performance and explored feature importance and overfitting. Random Forest achieved better testing accuracy than the Decision Tree model in this experiment.
+
 **Internship:** AI & ML Internship  
 **Organization:** Elevate Labs
